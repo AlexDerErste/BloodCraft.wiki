@@ -5,16 +5,4 @@ Version: 1.0 by AlexDerErste
 
 Supported Minecraft Versions: 1.16.5
 ___
-## Overview
-* [What is Blood Craft?](https://github.com/AlexDerErste/BloodCraft/wiki/Home-(english))
-* How to install Blood Craft
-* Getting Started
-* Common Issues and Problems
-* How to report bugs
-___
-## Categories
-* Tools
-* Items
-* Blocks
-* Multi-Block Structures
-___
+[Home](https://github.com/AlexDerErste/BloodCraft/wiki/)
