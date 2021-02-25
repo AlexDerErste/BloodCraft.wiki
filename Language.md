@@ -1,3 +1,3 @@
 # Languages
 * [Englisch](https://github.com/AlexDerErste/BloodCraft/wiki/Home)
-* Deutsch
+* [Deutsch](https://github.com/AlexDerErste/BloodCraft/wiki/Startseite)
