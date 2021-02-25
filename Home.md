@@ -5,7 +5,6 @@ ___
 ### Overview
 * How to install Blood Craft
 * Getting Started
-* Common Issues and Problems
 * How to report bugs
 * Help us translate the wiki
 * FAQ
