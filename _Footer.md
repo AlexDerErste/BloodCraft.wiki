@@ -1,3 +1,4 @@
 ___
-Languages: [English](https://github.com/AlexDerErste/BloodCraft/wiki) | Deutsch
+[Blood Magic](https://www.curseforge.com/minecraft/mc-mods/blood-magic) developers: TehNut & WayofTime
+Blood Craft developer: AlexDerErste
 ___
