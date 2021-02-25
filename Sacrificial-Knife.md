@@ -4,4 +4,4 @@ ___
 
 ___
 ### Usage
-By right clicking the Sacrificial Knife, the user will lose a full heart and place 200 LP into his Blood Network.
+By right clicking the Sacrificial Knife, the user will lose two full hearts and place 200 LP into his Blood Network.
