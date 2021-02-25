@@ -1,1 +1,1 @@
-To get started with your new Adventure you should craft a Sacrifical Knife.
+To get started with your new Adventure you should craft a [Sacrificial Knife](github.com/AlexDerErste/BloodCraft/wiki/Sacrificial-Knife).
