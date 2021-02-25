@@ -1,0 +1,1 @@
+To get started with your new Adventure you should craft a Sacrifical Knife.
