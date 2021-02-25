@@ -6,6 +6,6 @@
 
 AlexDerErste
 
-Version	1.0
+Version: 1.0
 
-Supported Minecraft versions	1.16.5
+Supported Minecraft versions: 1.16.5
