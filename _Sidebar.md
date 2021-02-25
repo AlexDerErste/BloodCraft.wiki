@@ -5,4 +5,4 @@ Version: 1.0 by AlexDerErste
 
 Supported Minecraft Versions: 1.16.5
 ___
-[Home](https://github.com/AlexDerErste/BloodCraft/wiki/)
+[Home](https://github.com/AlexDerErste/BloodCraft/wiki/Language)
