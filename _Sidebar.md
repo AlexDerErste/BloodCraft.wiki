@@ -2,8 +2,7 @@
 
 # ![](https://static.wikia.nocookie.net/ftb_gamepedia/images/3/37/Modicon_Blood_Magic.png/revision/latest/scale-to-width-down/260?cb=20141125222817)
 
-# Current developer 
-
+Current developer:
 AlexDerErste
 
 Version: 1.0
