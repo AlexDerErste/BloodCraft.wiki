@@ -13,6 +13,7 @@ ___
 ___
 
 ### Categories
-* C1
-* C2
-* C3
+* Tools
+* Items
+* Blocks
+* Multi-Block Structures
