@@ -1,2 +1,4 @@
-## Blood Craft
-### Languages: [English](https://github.com/AlexDerErste/BloodCraft/wiki) | Deutsch
+___
+### Blood Craft
+Languages: [English](https://github.com/AlexDerErste/BloodCraft/wiki) | Deutsch
+___
